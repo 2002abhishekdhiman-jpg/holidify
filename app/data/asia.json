@@ -1,0 +1,92 @@
+[
+  {
+    "region": "South Asia",
+    "countries": [
+      { "countryName": "Thailand", "startingPrice": "₹28,999" },
+      { "countryName": "Vietnam", "startingPrice": "₹32,999" },
+      { "countryName": "Indonesia", "startingPrice": "₹35,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  },
+  {
+    "region": "South-East Asia",
+    "countries": [
+      { "countryName": "Singapore", "startingPrice": "₹42,999" },
+      { "countryName": "Malaysia", "startingPrice": "₹30,999" },
+      { "countryName": "Philippines", "startingPrice": "₹38,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd"
+  },
+  {
+    "region": "Europe",
+    "countries": [
+      { "countryName": "France", "startingPrice": "₹89,999" },
+      { "countryName": "Italy", "startingPrice": "₹84,999" },
+      { "countryName": "Switzerland", "startingPrice": "₹99,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a"
+  },
+  {
+    "region": "Africa",
+    "countries": [
+      { "countryName": "South Africa", "startingPrice": "₹74,999" },
+      { "countryName": "Kenya", "startingPrice": "₹69,999" },
+      { "countryName": "Morocco", "startingPrice": "₹79,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5"
+  },
+  {
+    "region": "West Asia",
+    "countries": [
+      { "countryName": "UAE", "startingPrice": "₹24,999" },
+      { "countryName": "Oman", "startingPrice": "₹34,999" },
+      { "countryName": "Qatar", "startingPrice": "₹39,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c"
+  },
+  {
+    "region": "Central Asia",
+    "countries": [
+      { "countryName": "Kazakhstan", "startingPrice": "₹44,999" },
+      { "countryName": "Uzbekistan", "startingPrice": "₹41,999" },
+      { "countryName": "Kyrgyzstan", "startingPrice": "₹39,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b"
+  },
+  {
+    "region": "East Asia",
+    "countries": [
+      { "countryName": "Japan", "startingPrice": "₹89,999" },
+      { "countryName": "South Korea", "startingPrice": "₹79,999" },
+      { "countryName": "China", "startingPrice": "₹69,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf"
+  },
+  {
+    "region": "North Europe",
+    "countries": [
+      { "countryName": "Norway", "startingPrice": "₹1,09,999" },
+      { "countryName": "Sweden", "startingPrice": "₹99,999" },
+      { "countryName": "Finland", "startingPrice": "₹94,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+  },
+  {
+    "region": "Southern Europe",
+    "countries": [
+      { "countryName": "Spain", "startingPrice": "₹79,999" },
+      { "countryName": "Portugal", "startingPrice": "₹82,999" },
+      { "countryName": "Greece", "startingPrice": "₹86,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1525874684015-58379d421a52"
+  },
+  {
+    "region": "Others",
+    "countries": [
+      { "countryName": "Australia", "startingPrice": "₹95,999" },
+      { "countryName": "New Zealand", "startingPrice": "₹1,09,999" },
+      { "countryName": "Canada", "startingPrice": "₹1,14,999" }
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+  }
+]

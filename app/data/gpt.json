@@ -1,0 +1,86 @@
+{
+  "indiaTours": [
+    {
+      "id": 1,
+      "title": "Manali Adventure Tour",
+      "location": "Manali, Himachal Pradesh",
+      "price": 14999,
+      "rating": 4.8,
+      "duration": "5 Days / 4 Nights",
+      "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23",
+      "description": "Snow-covered mountains, Solang Valley, and adventure activities."
+    },
+    {
+      "id": 2,
+      "title": "Goa Beach Holiday",
+      "location": "Goa",
+      "price": 11999,
+      "rating": 4.6,
+      "duration": "4 Days / 3 Nights",
+      "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+      "description": "Enjoy beaches, nightlife, and water sports."
+    },
+    {
+      "id": 3,
+      "title": "Kashmir Paradise Tour",
+      "location": "Srinagar, Kashmir",
+      "price": 18999,
+      "rating": 4.9,
+      "duration": "6 Days / 5 Nights",
+      "image": "https://images.unsplash.com/photo-1598091383021-15ddea10925d",
+      "description": "Dal Lake, Gulmarg, and scenic mountain views."
+    },
+    {
+      "id": 4,
+      "title": "Jaipur Heritage Tour",
+      "location": "Jaipur, Rajasthan",
+      "price": 9999,
+      "rating": 4.5,
+      "duration": "3 Days / 2 Nights",
+      "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245",
+      "description": "Explore forts, palaces, and Rajasthani culture."
+    }
+  ],
+  "internationalTours": [
+    {
+      "id": 101,
+      "title": "Dubai Luxury Tour",
+      "location": "Dubai, UAE",
+      "price": 45999,
+      "rating": 4.8,
+      "duration": "5 Days / 4 Nights",
+      "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c",
+      "description": "Burj Khalifa, Desert Safari, and luxury shopping."
+    },
+    {
+      "id": 102,
+      "title": "Bali Island Escape",
+      "location": "Bali, Indonesia",
+      "price": 52999,
+      "rating": 4.9,
+      "duration": "6 Days / 5 Nights",
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4",
+      "description": "Beautiful beaches, temples, and tropical landscapes."
+    },
+    {
+      "id": 103,
+      "title": "Paris Romantic Tour",
+      "location": "Paris, France",
+      "price": 89999,
+      "rating": 4.9,
+      "duration": "7 Days / 6 Nights",
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+      "description": "Eiffel Tower, Louvre Museum, and Seine River cruise."
+    },
+    {
+      "id": 104,
+      "title": "Switzerland Scenic Tour",
+      "location": "Zurich, Switzerland",
+      "price": 119999,
+      "rating": 5.0,
+      "duration": "8 Days / 7 Nights",
+      "image": "https://images.unsplash.com/photo-1527668752968-14dc70a27c95",
+      "description": "Alps, lakes, and breathtaking mountain views."
+    }
+  ]
+}

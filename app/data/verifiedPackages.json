@@ -1,0 +1,122 @@
+[
+  {
+    "tourId": "verified",
+    "name": "Dubai Luxury Escape",
+    "price": 54999,
+    "imageUrl": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c"
+  },
+  {
+    "tourId": "verified",
+    "name": "Singapore City Lights",
+    "price": 62999,
+    "imageUrl": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd"
+  },
+  {
+    "tourId": "verified",
+    "name": "Bali Paradise Retreat",
+    "price": 49999,
+    "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4"
+  },
+  {
+    "tourId": "verified",
+    "name": "Maldives Water Villas",
+    "price": 89999,
+    "imageUrl": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd"
+  },
+  {
+    "tourId": "verified",
+    "name": "Thailand Island Hopper",
+    "price": 45999,
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  },
+  {
+    "tourId": "verified",
+    "name": "Vietnam Discovery Tour",
+    "price": 42999,
+    "imageUrl": "https://images.unsplash.com/photo-1528127269322-539801943592"
+  },
+  {
+    "tourId": "verified",
+    "name": "Japan Cherry Blossom Tour",
+    "price": 119999,
+    "imageUrl": "https://images.unsplash.com/photo-1492571350019-22de08371fd3"
+  },
+  {
+    "tourId": "verified",
+    "name": "South Korea Explorer",
+    "price": 78999,
+    "imageUrl": "https://images.unsplash.com/photo-1538485399081-7c897f0f74a8"
+  },
+  {
+    "tourId": "verified",
+    "name": "Turkey Heritage Journey",
+    "price": 69999,
+    "imageUrl": "https://images.unsplash.com/photo-1527838832700-5059252407fa"
+  },
+  {
+    "tourId": "verified",
+    "name": "Swiss Alps Adventure",
+    "price": 149999,
+    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+  },
+  {
+    "tourId": "verified",
+    "name": "Paris Romantic Getaway",
+    "price": 129999,
+    "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+  },
+  {
+    "tourId": "verified",
+    "name": "London Highlights Tour",
+    "price": 124999,
+    "imageUrl": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad"
+  },
+  {
+    "tourId": "verified",
+    "name": "Italy Grand Vacation",
+    "price": 139999,
+    "imageUrl": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9"
+  },
+  {
+    "tourId": "verified",
+    "name": "Greece Island Escape",
+    "price": 114999,
+    "imageUrl": "https://images.unsplash.com/photo-1533105079780-92b9be482077"
+  },
+  {
+    "tourId": "verified",
+    "name": "Australia Coastal Drive",
+    "price": 159999,
+    "imageUrl": "https://images.unsplash.com/photo-1523482580672-f109ba8cb9be"
+  },
+  {
+    "tourId": "verified",
+    "name": "New Zealand Explorer",
+    "price": 169999,
+    "imageUrl": "https://images.unsplash.com/photo-1469521669194-babb45599def"
+  },
+  {
+    "tourId": "verified",
+    "name": "Canada Rockies Tour",
+    "price": 144999,
+    "imageUrl": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce"
+  },
+  {
+    "tourId": "verified",
+    "name": "USA West Coast Adventure",
+    "price": 154999,
+    "imageUrl": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29"
+  },
+  {
+    "tourId": "verified",
+    "name": "South Africa Wildlife Safari",
+    "price": 99999,
+    "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801"
+  },
+  {
+    "tourId": "verified",
+    "name": "Mauritius Beach Holiday",
+    "price": 84999,
+    "imageUrl": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+  }
+]

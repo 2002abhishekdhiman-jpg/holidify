@@ -1,0 +1,22 @@
+[
+  {
+    "id": "international",
+    "h": "International trips you can take"
+  },
+  {
+    "id": "india",
+    "h": "Top package destinations in India"
+  },
+  {
+    "id": "verified",
+    "h": "Most popular tour packages by verified agents"
+  },
+  {
+    "id": "honeymoon",
+    "h": "Book your honeymoon package"
+  },
+  {
+    "id": "discover",
+    "h": "Discover the best places on Holidify"
+  }
+]
